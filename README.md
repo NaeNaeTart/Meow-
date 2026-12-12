@@ -58,4 +58,4 @@ A high-performance, feature-rich Discord bot built with `discord.js` v14, priori
 - C++ Build Tools (for `canvas` and `sharp` binaries)
 
 ---
-*Created with 🐾 by the Meow! Team.*
+*Created with 🐾 by uh… someone.*
