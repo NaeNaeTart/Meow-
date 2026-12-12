@@ -1,42 +1,42 @@
-# Meow! Discord Bot 🐾
+# Meow! Discord Bot 
 
 A high-performance, feature-rich Discord bot built with `discord.js` v14, prioritizing non-blocking asynchronous operations and a premium user experience.
 
-## 🚀 Core Features
+##  Core Features
 
-### 💰 Economy & Games
+###  Economy & Games
 - **Paws & Scratches:** Earn and spend virtual currency.
 - **Games:** `/slots`, `/rps` (Rock Paper Scissors), and `/trivia`.
 - **Social Economy:** `/daily`, `/work`, `/pay`, and `/rob` (risky but rewarding!).
 - **Leaderboards:** Track the wealthiest users in the server.
 
-### 🎭 Social & Fun
+###  Social & Fun
 - **Interactions:** `/hug`, `/bite`, and `/boop` using a high-quality local image stash.
 - **Animals:** `/axolotl` and `/dogfact` with smart fallback logic.
 - **Avatars:** `/avatar-meow` to generate customized cat avatars.
 
-### 🛠️ Utility & Tools
+###  Utility & Tools
 - **Image Compression:** `/compress` using the high-performance `sharp` library (supports resizing and format conversion).
 - **Link Shortener:** `/shorten` with support for CleanURI, Is.gd, TinyURL, and Da.gd.
 - **Dictionary:** `/dictionary` with both Standard and Urban Dictionary (slang) support.
 - **Gaming:** `/freegame` to discover random free-to-play titles.
 
-### 🛡️ Moderation & Management
+###  Moderation & Management
 - **Warning System:** `/warn` and `/warnhistory` for server moderation.
 - **Voice Control:** `/vcmute`, `/vcunmute`, `/vcdeafen`, and `/vcundeafen` with persistent state tracking.
 - **AFK System:** `/afk` to let others know when you're away.
 
-### 🌐 Scratch API (Equicord)
+###  Scratch API (Equicord)
 - Built-in HTTP server (Port 2444) providing a public API for external plugins.
 - Automatically creates a secure tunnel via `localtunnel` for remote access.
 
-## 🏗️ Architecture
+##  Architecture
 
 - **Centralized Database Manager (`db.js`):** Uses an in-memory cache and an asynchronous, queue-based disk writing system to eliminate event-loop blocking.
 - **Modular Commands:** Cleanly organized into `fun`, `useful`, and `economy` categories.
 - **Hybrid Deployment:** Supports both Global and Guild-specific command registration.
 
-## ⚙️ Setup
+## Setup
 
 1.  **Install dependencies**:
     ```bash
@@ -53,7 +53,7 @@ A high-performance, feature-rich Discord bot built with `discord.js` v14, priori
     - **Development:** `npm run dev`
     - **Production:** `npm run start`
 
-## 📦 Requirements
+##  Requirements
 - Node.js 18.x or higher
 - C++ Build Tools (for `canvas` and `sharp` binaries)
 
